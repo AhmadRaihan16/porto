@@ -7,8 +7,8 @@ export const profile = {
   brandMark: ['AR', 'AZ'],
   // Opsional: isi jika ingin menampilkan kampus/angkatan, misal: 'Mahasiswa Sistem Informasi, 2024'
   majorYear: '',
-  // Ganti gambar dengan menimpa file public/profile.jpg atau ubah path/URL ini. Kosongkan ('') untuk avatar inisial.
-  photoUrl: '/profile.jpg',
+  // Kosongkan ('') untuk menampilkan emblem monogram AR/AZ di pusat orbit.
+  photoUrl: '',
   // Opsional: isi path file CV di folder public/ (misal '/cv.pdf') agar tombol Download CV tampil otomatis.
   cvUrl: '/CV-Ahmad-Raihan-Arifianza.pdf',
 

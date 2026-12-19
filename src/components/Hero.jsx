@@ -9,6 +9,10 @@ export default function Hero({ profile, hasProjects, hasContact, hasAbout }) {
       ? profile.name.trim().split(/\s+/)[0]
       : 'Raihan'
   const hasPhoto = hasRealValue(profile.photoUrl)
+  const emblemLines =
+    Array.isArray(profile.brandMark) && profile.brandMark.length === 2
+      ? profile.brandMark
+      : [getInitials(profile.name)]
   const hasGithub = hasRealValue(profile.contact?.github)
   const hasCv = hasRealValue(profile.cvUrl)
 
@@ -140,7 +144,22 @@ export default function Hero({ profile, hasProjects, hasContact, hasAbout }) {
                     className="orbit-photo"
                   />
                 ) : (
-                  <div className="orbit-initials">{getInitials(profile.name)}</div>
+                  <div
+                    className="orbit-emblem"
+                    aria-label={
+                      hasName
+                        ? `Monogram ${emblemLines.join('')} untuk ${profile.name.trim()}`
+                        : 'Monogram ARAZ'
+                    }
+                  >
+                    <span className="orbit-emblem-inner">
+                      {emblemLines.map((line) => (
+                        <span key={line} className="orbit-emblem-line">
+                          {line}
+                        </span>
+                      ))}
+                    </span>
+                  </div>
                 )}
               </div>
             </div>
