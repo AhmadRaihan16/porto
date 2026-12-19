@@ -199,7 +199,7 @@ export const profile = {
       screenshotAlt:
         'Conceptual showcase Custom MPV Media Player menampilkan video filter aktif, GLSL shader, subtitle Bahasa Indonesia, dan kontrol pemutaran',
       demoUrl: '',
-      repoUrl: '',
+      repoUrl: 'https://github.com/AhmadRaihan16/MPV-lebih_ringan',
     },
   ],
 
