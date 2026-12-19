@@ -1441,6 +1441,18 @@ a {
   align-items: stretch;
 }
 
+/* ponytail: kartu terakhir ganjil di supporting grid span penuh agar tidak ada celah kosong */
+.project-grid > .project-supporting:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(320px, 1.18fr) minmax(0, 1fr);
+}
+
+.project-grid > .project-supporting:last-child:nth-child(odd) .project-stage {
+  border-bottom: none;
+  border-right: 1px solid var(--border);
+}
+
 .project-card {
   background-color: var(--surface);
   border: 1px solid var(--border);
@@ -2688,9 +2700,16 @@ a {
     position: static;
   }
 
-  .project-featured .project-stage {
+  .project-featured .project-stage,
+  .project-grid > .project-supporting:last-child:nth-child(odd) .project-stage {
     border-right: none;
     border-bottom: 1px solid var(--border);
+  }
+
+  .project-grid > .project-supporting:last-child:nth-child(odd) {
+    grid-column: auto;
+    display: flex;
+    flex-direction: column;
   }
 
   .hero-title {

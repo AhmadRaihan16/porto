@@ -383,8 +383,8 @@ export default function Projects({ projects = [], indexLabel = '03' }) {
             </h2>
           </div>
           <p className="section-lead">
-            Tiga karya dengan bentuk dan tantangan berbeda: aplikasi mobile personal, platform web
-            akademik, serta kustomisasi pemutar media desktop.
+            Berbagai karya dengan bentuk dan tantangan berbeda: aplikasi mobile personal, platform
+            web akademik, serta kustomisasi pemutar media desktop.
           </p>
         </div>
 

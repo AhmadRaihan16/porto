@@ -201,6 +201,30 @@ export const profile = {
       demoUrl: '',
       repoUrl: 'https://github.com/AhmadRaihan16/MPV-lebih_ringan',
     },
+    {
+      number: '04',
+      featured: false,
+      visualType: 'showcase',
+      stageTone: 'berithung',
+      visualBadge: 'CONCEPTUAL SHOWCASE',
+      category: 'ACADEMIC PROJECT',
+      title: 'RENTALIA',
+      description:
+        'A web-based car rental management platform designed to simplify vehicle rental operations, including vehicle management, customer bookings, and payment verification.',
+      highlightsLabel: 'Fitur utama',
+      highlights: [
+        'Katalog & Manajemen Armada',
+        'Pemesanan Kendaraan & Riwayat Transaksi',
+        'Verifikasi Pembayaran QRIS',
+        'Dashboard Admin & Laporan Transaksi',
+      ],
+      tech: ['Laravel', 'PHP', 'Livewire', 'MySQL', 'Tailwind CSS', 'Vite'],
+      screenshotUrl: '/projects/rentalia-showcase.png',
+      screenshotAlt:
+        'Conceptual showcase platform web RENTALIA menampilkan katalog armada SUV, kartu pemesanan, dan ringkasan manajemen armada dengan verifikasi QRIS',
+      demoUrl: '',
+      repoUrl: 'https://github.com/AhmadRaihan16/Rentalia_CC',
+    },
   ],
 
   // Perjalanan belajar nyata. Gunakan status: 'COMPLETED', 'EXPLORING', atau 'CURRENTLY LEARNING'.
