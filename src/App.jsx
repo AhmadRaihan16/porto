@@ -9,6 +9,7 @@ import Projects from './components/Projects.jsx'
 import Journey from './components/Journey.jsx'
 import Contact from './components/Contact.jsx'
 import Footer from './components/Footer.jsx'
+import InteractiveBackground from './components/InteractiveBackground.jsx'
 import { hasAnyContact, hasRealValue, profile } from './data/profile.js'
 
 const THEME_STORAGE_KEY = 'araz-portfolio-theme'
@@ -110,10 +111,13 @@ export default function App() {
   const nextIndex = () => String(++sectionNum).padStart(2, '0')
 
   return (
-    <div className="page">
-      <a className="skip-link" href="#konten-utama">
-        Lewati ke konten utama
-      </a>
+    <>
+      <InteractiveBackground theme={theme} />
+
+      <div className="page">
+        <a className="skip-link" href="#konten-utama">
+          Lewati ke konten utama
+        </a>
 
       <Navbar
         name={profile.name}
@@ -147,6 +151,7 @@ export default function App() {
       </main>
 
       <Footer name={profile.name} links={navLinks} contact={profile.contact} />
-    </div>
+      </div>
+    </>
   )
 }
