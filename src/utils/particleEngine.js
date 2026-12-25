@@ -120,7 +120,6 @@ export function createParticleEngine({ canvas, auroraEl, getTheme }) {
     ripples.push({ x, y, radius: 4, maxRadius: 155, alpha: 1 })
     if (ripples.length > 5) ripples.shift()
 
-    // Dorongan halus pada partikel sekitar titik klik
     for (let i = 0; i < particles.length; i++) {
       const p = particles[i]
       const py = ((p.y - smoothScrollY * 0.08) % height + height) % height
@@ -150,7 +149,6 @@ export function createParticleEngine({ canvas, auroraEl, getTheme }) {
     const theme = getTheme() === 'light' ? 'light' : 'dark'
     const palette = PALETTES[theme]
 
-    // Smooth scroll parallax
     smoothScrollY += (scrollY - smoothScrollY) * 0.08
     const parallaxOffset = smoothScrollY * 0.08
 
@@ -177,7 +175,6 @@ export function createParticleEngine({ canvas, auroraEl, getTheme }) {
     const repelRadius = 135
     const drawY = new Float32Array(particles.length)
 
-    // Update posisi & interaksi mouse
     for (let i = 0; i < particles.length; i++) {
       const p = particles[i]
 
@@ -213,7 +210,6 @@ export function createParticleEngine({ canvas, auroraEl, getTheme }) {
       }
     }
 
-    // Garis koneksi antarpartikel
     ctx.lineWidth = 0.8
     for (let i = 0; i < particles.length; i++) {
       const a = particles[i]
@@ -235,7 +231,6 @@ export function createParticleEngine({ canvas, auroraEl, getTheme }) {
         }
       }
 
-      // Garis tipis dari partikel ke kursor mouse
       if (pointer.active && finePointer && !reducedMotion) {
         const mdx = a.x - pointer.x
         const mdy = ay - pointer.y
@@ -252,7 +247,6 @@ export function createParticleEngine({ canvas, auroraEl, getTheme }) {
       }
     }
 
-    // Gambar titik partikel
     for (let i = 0; i < particles.length; i++) {
       const p = particles[i]
       const [r, g, bl] = palette[p.tone]
@@ -262,7 +256,6 @@ export function createParticleEngine({ canvas, auroraEl, getTheme }) {
       ctx.fill()
     }
 
-    // Efek ripple saat klik
     if (ripples.length > 0) {
       const [r, g, bl] = palette.gold
       for (let i = ripples.length - 1; i >= 0; i--) {

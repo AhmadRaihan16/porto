@@ -34,14 +34,10 @@ export default function Hero({ profile, hasProjects, hasContact, hasAbout }) {
 
   return (
     <section id="beranda" className="hero">
-      <div className="hero-glow" aria-hidden="true" />
       <div className="container hero-grid">
         <div className="hero-content">
           <p className="hero-eyebrow">
-            <span className="eyebrow-dot" aria-hidden="true" />
-            <span>
-              {hasName ? `${profile.name.trim().toUpperCase()} · INFORMATION SYSTEMS` : 'INFORMATION SYSTEMS'}
-            </span>
+            <span>{hasName ? profile.name.trim().toUpperCase() : 'PORTOFOLIO'}</span>
           </p>
 
           <h1 className="hero-title">

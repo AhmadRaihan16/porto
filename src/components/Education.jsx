@@ -57,8 +57,6 @@ export default function Education({ education, indexLabel = '02' }) {
           ref={cardRef}
           className={`education-card ${isVisible ? 'is-visible' : ''}`}
         >
-          <span className="education-glow" aria-hidden="true" />
-
           <div className="education-content">
             <div className="education-top">
               {hasRealValue(education.period) && (

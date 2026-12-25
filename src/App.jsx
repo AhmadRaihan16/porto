@@ -10,6 +10,7 @@ import Journey from './components/Journey.jsx'
 import Contact from './components/Contact.jsx'
 import Footer from './components/Footer.jsx'
 import InteractiveBackground from './components/InteractiveBackground.jsx'
+import WelcomeIntro from './components/WelcomeIntro.jsx'
 import { hasAnyContact, hasRealValue, profile } from './data/profile.js'
 
 const THEME_STORAGE_KEY = 'araz-portfolio-theme'
@@ -112,6 +113,7 @@ export default function App() {
 
   return (
     <>
+      <WelcomeIntro />
       <InteractiveBackground theme={theme} />
 
       <div className="page">

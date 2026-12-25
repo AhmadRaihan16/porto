@@ -174,7 +174,7 @@ export const profile = {
       screenshotUrl: '/projects/mobilitiq-showcase.png',
       screenshotAlt:
         'Product showcase platform MobilitiQ menampilkan kalkulator biaya EV, perbandingan biaya BBM dan listrik, serta peta fasilitas SPKLU dan SPBKLU',
-      demoUrl: '',
+      demoUrl: 'https://mobilitiq-web.vercel.app/',
       repoUrl: '',
     },
     {

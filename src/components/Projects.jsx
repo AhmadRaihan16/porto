@@ -11,7 +11,6 @@ function ProjectVisual({ project }) {
   if (project.visualType === 'phone') {
     return (
       <div className="project-stage stage-phone">
-        <span className="stage-ambient stage-ambient-gold" aria-hidden="true" />
         <svg
           className="finance-motif"
           viewBox="0 0 360 440"
@@ -65,16 +64,9 @@ function ProjectVisual({ project }) {
     const tone = project.stageTone || 'mpv'
     const isEv = tone === 'ev'
     const hasBadge = hasRealValue(project.visualBadge)
-    const ambientClass =
-      tone === 'ev'
-        ? 'stage-ambient-ev'
-        : tone === 'berithung'
-          ? 'stage-ambient-gold'
-          : 'stage-ambient-mpv'
 
     return (
       <div className={`project-stage stage-showcase stage-showcase-${tone}`}>
-        <span className={`stage-ambient ${ambientClass}`} aria-hidden="true" />
         {isEv && <span className="ev-energy-line" aria-hidden="true" />}
 
         <div className="showcase-frame">
@@ -104,7 +96,6 @@ function ProjectVisual({ project }) {
   if (project.visualType === 'browser') {
     return (
       <div className="project-stage stage-browser">
-        <span className="stage-ambient stage-ambient-ev" aria-hidden="true" />
         <span className="ev-energy-line" aria-hidden="true" />
 
         <div className="mockup-browser">
@@ -145,8 +136,6 @@ function ProjectVisual({ project }) {
     // Visual ini merupakan conceptual mockup berbasis HTML dan CSS, bukan screenshot aplikasi asli.
     return (
       <div className="project-stage stage-mpv">
-        <span className="stage-ambient stage-ambient-mpv" aria-hidden="true" />
-
         <div className="mockup-mpv">
           <div className="mpv-titlebar" aria-hidden="true">
             <span className="mpv-window-title">mpv · Custom Configuration</span>
